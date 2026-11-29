@@ -9,7 +9,8 @@ requirements = python3,kivy
 orientation = portrait
 fullscreen = 1
 android.api = 35
-android.minapi = 23
+android.minapi = 26
+android.ndk_api = 26
 android.archs = arm64-v8a, armeabi-v7a
 [buildozer]
 log_level = 2
